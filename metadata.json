@@ -1,0 +1,6 @@
+{
+  "name": "Elev8 Naturals",
+  "description": "Premium whole foods e-commerce app featuring dry fruits, spices, seeds, snacks, and superfoods, with a personal AI recipe and health assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
